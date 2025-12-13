@@ -1,0 +1,68 @@
+{
+  "name": "guide",
+  "path": "guide",
+  "slug": "guide",
+  "files": [
+    {
+      "name": "00-installation.md",
+      "path": "guide/00-installation.md",
+      "slug": "00-installation",
+      "metadata": {}
+    },
+    {
+      "name": "01-command.md",
+      "path": "guide/01-command.md",
+      "slug": "01-command",
+      "metadata": {}
+    },
+    {
+      "name": "02-example.md",
+      "path": "guide/02-example.md",
+      "slug": "02-example",
+      "metadata": {}
+    },
+    {
+      "name": "03-directory.md",
+      "path": "guide/03-directory.md",
+      "slug": "03-directory",
+      "metadata": {}
+    },
+    {
+      "name": "04-libraries.md",
+      "path": "guide/04-libraries.md",
+      "slug": "04-libraries",
+      "metadata": {}
+    },
+    {
+      "name": "05-hash-loader.md",
+      "path": "guide/05-hash-loader.md",
+      "slug": "05-hash-loader",
+      "metadata": {}
+    },
+    {
+      "name": "06-class-loader.md",
+      "path": "guide/06-class-loader.md",
+      "slug": "06-class-loader",
+      "metadata": {}
+    },
+    {
+      "name": "07-composing.md",
+      "path": "guide/07-composing.md",
+      "slug": "07-composing",
+      "metadata": {}
+    },
+    {
+      "name": "08-custom-tags.md",
+      "path": "guide/08-custom-tags.md",
+      "slug": "08-custom-tags",
+      "metadata": {}
+    },
+    {
+      "name": "09-appendix.md",
+      "path": "guide/09-appendix.md",
+      "slug": "09-appendix",
+      "metadata": {}
+    }
+  ],
+  "folders": {}
+}
