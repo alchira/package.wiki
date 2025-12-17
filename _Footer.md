@@ -1,3 +1,4 @@
+<br/>
 <p align="center">
 <b>Xtatix Wiki</b> · © 2025 Vyshnav Prasad
 <br/> Built with ❤️ for vanilla web
@@ -14,5 +15,5 @@
     <a href="https://github.com/sponsors/yshelldev">Sponsor</a>
 </p></b>
   
-<br/> ·&nbsp;&nbsp;·&nbsp;&nbsp;· 
+·&nbsp;&nbsp;·&nbsp;&nbsp;· 
 </div>  
