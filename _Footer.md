@@ -1,9 +1,4 @@
-<br/>
-
-<p align="center">
-  <b>Xtatix Wiki</b> · © 2025 Vyshnav Prasad
-  <br/> Built with ❤️ for vanilla web
-</p>
+</br>
 <p align="center" class="~$$navbar">
 <b><p align="center">
     <a href="https://github.com/xtatixone/tutorial">Tutorial</a>
@@ -15,5 +10,9 @@
     <a href="https://github.com/sponsors/yshelldev">Sponsor</a>
 </p></b>
   </p>
+<br/>
 
-</br>  
+<p align="center">
+  <b>Xtatix Wiki</b> · © 2025 Vyshnav Prasad
+  <br/> Built with ❤️ for vanilla web
+</p>  
