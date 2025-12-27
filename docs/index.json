@@ -68,6 +68,12 @@
       "path": "documentation/appendix.md",
       "slug": "appendix",
       "metadata": {}
+    },
+    {
+      "name": "styles.css",
+      "path": "documentation/styles.css",
+      "slug": "styles",
+      "metadata": {}
     }
   ],
   "folders": {}
