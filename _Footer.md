@@ -1,3 +1,5 @@
+```html
+
 <br/>
 <p align="center">
 <b>Alchira Wiki</b> · © 2025 Vyshnav Prasad
@@ -20,3 +22,5 @@
 
 ·&nbsp;&nbsp;·&nbsp;&nbsp;· 
 </div>
+
+```
