@@ -8,7 +8,7 @@
 
   <b>
     <p align="center">
-      <a href="https://github.com/alchira/package/wiki">Get-Started</a>
+      <a href="https://github.com/alchira/package/wiki">Get Started</a>
       &nbsp; · &nbsp;
       <a href="https://github.com/alchira/tutorial">Tutorial</a>
       &nbsp; · &nbsp;
