@@ -8,13 +8,13 @@
 
   <b>
     <p align="center">
+      <a href="https://github.com/alchira/package/wiki">Get-Started</a>
+      &nbsp; · &nbsp;
       <a href="https://github.com/alchira/tutorial">Tutorial</a>
       &nbsp; · &nbsp;
-      <a href="https://github.com/alchira/package/wiki">Documentation</a>
+      <a href="https://github.com/sponsors/yshelldev">Sponsor</a>
       &nbsp; · &nbsp;
       <a href="https://github.com/orgs/alchira/discussions">Discussions</a>
-      &nbsp; · &nbsp;
-      <a href="https://github.com/sponsors/yshelldev">Sponsor</a>
     </p>
   </b>
 
