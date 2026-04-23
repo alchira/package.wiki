@@ -12,8 +12,6 @@
       &nbsp; · &nbsp;
       <a href="https://github.com/alchira/tutorial">Tutorial</a>
       &nbsp; · &nbsp;
-      <a href="https://github.com/sponsors/yshelldev">Support</a>
-      &nbsp; · &nbsp;
       <a href="https://github.com/orgs/alchira/discussions">Discussions</a>
     </p>
   </b>
